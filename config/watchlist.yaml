@@ -1,0 +1,69 @@
+# =============================================================================
+# Product Watchlist
+# =============================================================================
+# Fields:
+#   category:     GPU | CPU | HDD | SSD
+#   name:         Human-readable product name
+#   model:        Search keyword / model number
+#   target_price: Target procurement price (your local currency). Omit if monitoring only.
+#   priority:     1 (highest) to 10 (lowest). Controls report ordering.
+#   enabled:      true | false  (disabled products are skipped during scraping)
+# =============================================================================
+
+products:
+  - category: GPU
+    name: "NVIDIA GeForce RTX 5090"
+    model: "RTX 5090"
+    target_price: 12000
+    priority: 1
+
+  - category: GPU
+    name: "NVIDIA GeForce RTX 5080"
+    model: "RTX 5080"
+    target_price: 7500
+    priority: 2
+
+  - category: GPU
+    name: "AMD Radeon RX 9070 XT"
+    model: "RX 9070 XT"
+    target_price: 4500
+    priority: 3
+
+  - category: CPU
+    name: "Intel Core i9-14900K"
+    model: "i9-14900K"
+    target_price: 3500
+    priority: 2
+
+  - category: CPU
+    name: "AMD Ryzen 9 9950X3D"
+    model: "Ryzen 9 9950X3D"
+    target_price: 4200
+    priority: 3
+
+  - category: CPU
+    name: "Intel Core Ultra 9 285K"
+    model: "Ultra 9 285K"
+    priority: 5
+
+  - category: SSD
+    name: "Samsung 990 Pro 4TB NVMe"
+    model: "Samsung 990 Pro 4TB"
+    target_price: 2500
+    priority: 4
+
+  - category: SSD
+    name: "WD Black SN850X 4TB"
+    model: "WD Black SN850X 4TB"
+    priority: 6
+
+  - category: HDD
+    name: "Seagate IronWolf Pro 24TB"
+    model: "ST24000NM002J"
+    target_price: 3200
+    priority: 5
+
+  - category: HDD
+    name: "WD Gold 24TB Enterprise"
+    model: "WD Gold 24TB"
+    priority: 6

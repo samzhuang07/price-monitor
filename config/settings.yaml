@@ -1,0 +1,38 @@
+# =============================================================================
+# Price Monitor System Configuration
+# =============================================================================
+
+proxy:
+  http: ""                # http://user:pass@host:port
+  https: ""               # https://user:pass@host:port
+  no_proxy:
+    - localhost
+    - 127.0.0.1
+
+rate_limit:
+  min_delay: 2.0          # seconds between requests (per domain)
+  max_delay: 5.0          # random jitter added to delay
+  per_domain: true        # track rate limits per-domain
+
+retry:
+  max_attempts: 3
+  base_delay: 1.0         # exponential backoff: base * 2^attempt
+  max_delay: 30.0
+
+scraper:
+  timeout: 30             # HTTP request timeout (seconds)
+  playwright_fallback: true
+  headless: true
+  user_agents: []         # leave empty to auto-generate via fake_useragent
+
+report:
+  output_dir: "reports"
+  history_days: 30
+  highlight_drops_pct: 5.0    # highlight price drops >= this %
+  include_stock_changes: true
+
+logging:
+  level: "INFO"
+  file: "logs/price_monitor.log"
+  max_bytes: 10485760     # 10 MB before rotation
+  backup_count: 5
